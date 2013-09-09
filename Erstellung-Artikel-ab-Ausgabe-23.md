@@ -35,7 +35,7 @@ Grundsätzlich unterscheiden wir zwischen zwei Zweigen (branch)
 
 Folgt den [Installationsanweisungen für Octopress](http://octopress.org/docs/setup/). Anschließend erstellt ihr eine lokale Kopie der Branch ```source``` mittels
 
-```
+```shell
 git clone https://github.com/libreas/libreas.github.io.git -b source libreas.github.io 
 
 cd libreas.github.io
@@ -45,17 +45,17 @@ Neue Ausgaben und Artikel werden im Ordner ```source``` abgelegt. Der Ordner ```
 
 Wichtige Befehle
 
-```
+```shell
 rake generate
 ```
 erstellt aus dem ```source``` Ordner den ```public``` Ordner, i.e. Dateien für die öffentliche Sicht.
 
-```
+```shell
 rake preview
 ```
 starte den lokalen Server, der unter [http://localhost:4000](http://localhost:4000) im Webbrowser sichtbar ist.
 
-```
+```shell
 rake deploy
 ```
 schickt die öffentliche Sicht zu GitHub Pages.
@@ -70,7 +70,7 @@ aufrufen.
 
 Die Änderungen in der ```source```branch wie folgt an GitHub schicken:
 
-```
+```shell
 git add .
 git commit -m "message für die Kollegen"
 git push origin source
@@ -84,7 +84,7 @@ Die Erstellung der URLs je Ausgabe und Artikel erfolgt wie bisher über die abge
 
 Eine Ausgabe besteht aus einem Ordner, der Ordner für jeden Artikel enthält. Eine Ordnerstruktur sieht wie folgt aus:
 
-```
+```shell
 - Ausgabe XX
 - index.html
 - - Inhalt
@@ -100,13 +100,13 @@ Eine Ausgabe besteht aus einem Ordner, der Ordner für jeden Artikel enthält. E
 ```
 Ein Ordner je Artikel ist notwendig, damit wir URIs generieren können. Anstelle von
 
-```
+```shell
 http://libreas.eu/ausgabe23/editorial.htm
 ```
 
 erhalten wir
 
-```
+```shell
 http://libreas.eu/ausgabe23/editorial/
 ```
 
@@ -117,7 +117,7 @@ Wenn Artikel in Markdown gesetzt werden, gilt die Dateiendung ```md```, für htm
 
 Mit der Metadatenauszeichnung beginnen wir einen Artikel. Sie ist in der YAML Syntax gehalten und enthält folgende Elemente, die sich selbst erklären:
 
-```
+```yaml
 ---
 
 layout: page
@@ -141,7 +141,7 @@ footer: true
 ```
 Mehrere Autoren werden als Liste angeführt. Wenn Kommentare gewünscht sind, dass
 
-```
+```yaml
 comments: true
 ```
 Aus diesen Angaben ergibt sich der Kopfteil eines Artikels und die eingebettenen Metadaten wie rdfa und schema.org.
@@ -151,7 +151,7 @@ Aus diesen Angaben ergibt sich der Kopfteil eines Artikels und die eingebettenen
 ## Hauptteil
 Der Hauptteil kann in html gesetzt werden.
 
-```
+```html
 <h3>Überschrift 1</h3>
 <p>Abschnitt></p>
 <h4>Überschrift 1.1</h4>
