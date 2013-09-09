@@ -139,7 +139,7 @@ footer: true
 
 ---
 ```
-Mehrere Autoren werden als Liste angeführt. Wenn Kommentare gwünscht sind, dass
+Mehrere Autoren werden als Liste angeführt. Wenn Kommentare gewünscht sind, dass
 
 ```
 comments: true
