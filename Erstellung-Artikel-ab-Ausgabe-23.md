@@ -139,7 +139,7 @@ footer: true
 
 ---
 ```
-Mehrere Autoren werden als Liste angeführt. Wenn Kommentare gewünscht sind, dass
+Mehrere Autoren werden als Liste angeführt. Wenn Kommentare gewünscht sind, dann
 
 ```yaml
 comments: true
