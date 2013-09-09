@@ -152,8 +152,8 @@ Aus diesen Angaben ergibt sich der Kopfteil eines Artikels und die eingebettenen
 Der Hauptteil kann in html gesetzt werden.
 
 ```
-<h3> Überschrift 1</h3>
+<h3>Überschrift 1</h3>
 <p>Abschnitt></p>
-<h4> Uberschrift 1.1</h4>
+<h4>Überschrift 1.1</h4>
 <p>…</p>
 ```
