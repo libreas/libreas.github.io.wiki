@@ -8,10 +8,10 @@ Wir nutzen [Ocotpress](http://octopress.org/), eine [Jekyll](https://github.com/
 
 Vorteile: 
 
-* Veröffentlichen nach dem Prinzipen der Linked Open Science [(vgl Kauppinen et al., 2011)](http://kauppinen.net/tomi/linked-open-science-camera-ready-2011-03-28.pdf)
+* Veröffentlichen nach dem Prinzipien der Linked Open Science [(vgl Kauppinen et al., 2011)](http://kauppinen.net/tomi/linked-open-science-camera-ready-2011-03-28.pdf)
 * einfache Migration des bisherigen ftp Archiv
 * volle Kontrolle über URL-Struktur
-* einheitliches Templating für Beiträge und eingebette Metadaten
+* einheitliches Templating für Beiträge und eingeebnete Metadaten
 * flexible Transformation von html, markdown oder tex Dokumenten in html
 * Versionierung mit Git
 * kommt unseren bisherigen Workflow viel näher als WYSIWYG Content Management Systemen wie Wordpress
