@@ -10,3 +10,6 @@ Mit dem Git-basierten Webauftritt soll auch der Redaktionsworkflow der LIBREAS h
 
 Erfahrungen haben gezeigt, dass EINE Vorlage für die AutorInnen weitgehend ignoriert wird: Entweder fehlt das Know-How oder die Gattung ist nicht adäquat umgesetzt.
 
+### Methode
+
+Ein vielversprechender Weg scheint der Weg über Markdown zu bieten, denn mit Markdown als Ausgangsformat unterstützt
