@@ -16,10 +16,32 @@ Für Ausgabe 24 wollen wir folgendes versuchen:
 
 ```                                            
 
-                                           --- >   *.html
+                                           --- >   Web (*.html)
                                            | 
  Final (*.doc)   --- >  Master (*.md)  ---- 
                                            |
-                                           --- >   *.pdf
+                                           --- >   EDOC (*.pdf)
 
+```
+
+#### doc to md
+
+```
+$ textutil -convert html artikel.doc -stdout | pandoc -f html -t markdown -o artikel.md
+```
+
+bekannte Probleme:
+
+- [textutils](http://ss64.com/osx/textutil.html) läuft nur auf Mac OS
+- Fußnoten werden nicht vollständig übernommen.
+
+Fußnoten in ```markdown```
+
+```
+im Text.[1^]
+
+[^1]: Klaus Gantert (2011): Elektronische Informationsressourcen für
+Historiker (= Bibliotheks- und Informationspraxis ; 43). Berlin ; Boston
+MA : De Gruyter Saur. Rezension:
+http://libreas.eu/ausgabe20/texte/16wiederkehr.htm.
 ```
