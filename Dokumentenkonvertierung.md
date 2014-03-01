@@ -12,4 +12,14 @@ Erfahrungen haben gezeigt, dass EINE Vorlage für die AutorInnen weitgehend igno
 
 ### Methode
 
-Ein vielversprechender Weg scheint der Weg über Markdown zu bieten, denn mit Markdown als Ausgangsformat unterstützt
+Für Ausgabe 24 wollen wir folgendes versuchen:
+
+```                                            
+
+                                           --- >   *.html
+                                           | 
+ Final (*.doc)   --- >  Master (*.md)  ---- 
+                                           |
+                                           --- >   *.pdf
+
+```
