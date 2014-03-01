@@ -45,3 +45,17 @@ Historiker (= Bibliotheks- und Informationspraxis ; 43). Berlin ; Boston
 MA : De Gruyter Saur. Rezension:
 http://libreas.eu/ausgabe20/texte/16wiederkehr.htm.
 ```
+
+#### md to pdf
+
+Mittels tex
+
+```
+pandoc artikel.md -o artikel.tex
+```
+
+To-Do: TeX-Vorlage für LIBREAS entwickeln
+
+#### md to html
+
+Mittel `pandoc` oder gleich `Jekyll`?
