@@ -54,7 +54,7 @@ Mittels tex
 pandoc --template=../header.sty --include-before=meta.tex  --smart --include-after=abstractTex.tex -N  --toc master.md -o master.tex
 ```
 
-To-Do: TeX-Vorlage für LIBREAS entwickeln
+TeX-Vorlage für LIBREAS entwickeln: `header.sty`
 
 #### md to html
 
