@@ -51,11 +51,12 @@ http://libreas.eu/ausgabe20/texte/16wiederkehr.htm.
 Mittels tex
 
 ```
-pandoc artikel.md -o artikel.tex
-```
+pandoc --template=../header.sty --include-before=meta.tex  --smart --include-after=abstractTex.tex -N  --toc master.md -o master.tex```
 
 To-Do: TeX-Vorlage für LIBREAS entwickeln
 
 #### md to html
 
-Mittel `pandoc` oder gleich `Jekyll`?
+```
+pandoc -S --include-before=meta.yaml --html-q-tags --toc master.md -o index.html
+```
