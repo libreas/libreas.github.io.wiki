@@ -51,7 +51,8 @@ http://libreas.eu/ausgabe20/texte/16wiederkehr.htm.
 Mittels tex
 
 ```
-pandoc --template=../header.sty --include-before=meta.tex  --smart --include-after=abstractTex.tex -N  --toc master.md -o master.tex```
+pandoc --template=../header.sty --include-before=meta.tex  --smart --include-after=abstractTex.tex -N  --toc master.md -o master.tex
+```
 
 To-Do: TeX-Vorlage für LIBREAS entwickeln
 
