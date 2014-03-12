@@ -54,6 +54,12 @@ Mittels tex
 pandoc --template=../header.sty --include-before=meta.tex  --smart --include-after=abstractTex.tex -N  --toc master.md -o master.tex
 ```
 
+Änderung der `section`:
+
+```
+sed -i.bak 's/subsubsection*/section*/g' master.tex
+````
+
 TeX-Vorlage für LIBREAS entwickeln: `header.sty`
 
 #### md to html
@@ -61,3 +67,4 @@ TeX-Vorlage für LIBREAS entwickeln: `header.sty`
 ```
 pandoc -S --include-before=meta.yaml --html-q-tags --toc master.md -o index.html
 ```
+
