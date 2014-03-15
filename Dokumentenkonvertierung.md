@@ -68,3 +68,9 @@ TeX-Vorlage für LIBREAS entwickeln: `header.sty`
 pandoc -S --include-before=meta.yaml --html-q-tags --toc master.md -o index.html
 ```
 
+submodule update
+
+```
+$ git submodule foreach git pull origin master
+````
+
