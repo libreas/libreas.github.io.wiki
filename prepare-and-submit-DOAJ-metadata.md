@@ -96,7 +96,7 @@ Tools needed:
 **Prefix**
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<records>`
+<records>
 ```
 
 **Row Template**
@@ -127,7 +127,9 @@ leave empty!
 
 **Suffix**
 
-`</records>`
+```
+</records>
+```
 
 ## 4.2. Edit XML file
 
