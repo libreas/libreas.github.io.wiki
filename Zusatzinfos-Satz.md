@@ -1,22 +1,21 @@
 # Allgemein (neue Ausgabe)
 
-* nicht vergessen: Pandoc aktualisieren (via homebrew auf Mac OSX: `brew upgrade pandoc`)
-* 1 Ordner pro Artikel anlegen (+ ggf. Unterordner `img` für Abbildungen)
-* standardmäßig gibt es folgende Dateien pro Artikel (mitunter fehlt Abstract):
+* nicht vergessen: Pandoc aktualisieren (via homebrew auf Mac OSX: `brew upgrade pandoc`), s. auch [Pandoc manual](https://pandoc.org/MANUAL.html)
+* 1 Ordner pro Artikel anlegen (+ ggf. Unterordner `img` für Abbildungen); standardmäßig gibt es folgende Dateien pro Artikel (mitunter fehlt Abstract):
   - Artikel (docx -> MD -> HTML / TEX>PDF)
-  - Abstract (MD)
-  - Vita (MD)
+  - Abstract (MD -> HTML / TEX>PDF)
+  - Vita (MD -> HTML / TEX>PDF)
   - Metadaten (YAML, tex)
 
 # Bekannte Fehlerquellen
 
 * in YAML: `date` immer vollständig angeben, z.B. `2018-01-01` (sonst Fehler bei HTML-Ausgabe)
-* **Achtung** bei Anführungszeichen im Titel - in YAML ersetzen: `"` -> <q>
+* **Achtung** bei Anführungszeichen im Titel - in YAML ersetzen: `"` -> `<q>`
 * index.html sollte mit `---` beginnen (keine Leerzeile!)
 
 # Abbildungen
 
-* Markdown Syntax: `![caption](img/$filename)`
+* Markdown Syntax, um Abb. einzubinden: `![caption](img/$filename)`
 * ggf. prüfen: muss Datei noch gedreht/beschnitten werden?
 * Datei zu groß? Lässt sich mit [ImageMagick](https://www.imagemagick.org/) (CL tool) leicht bearbeiten – z.B.
 
@@ -35,3 +34,7 @@ magick convert image.jpg -resize 50% image.jpg
 * pandoc scheint ab Version 2 für MD/TEX standardmäßig smart quotes zu setzen, der Zusatz `--smart` erscheint nicht mehr erforderlich
 * nach Konvertierung in tex muss Überschriftenebene angepasst werden (mit `sed`: "subsection" ersetzen mit "section")
 * Grund: Überschriften in Markdown starten bei Ebene 3 (Ebene 1+2 werden als etwas anderes interpretiert); um korrekte Ebene in PDF zu erzeugen, muss Ebene angepasst werden - z.B. md: level 3 = tex: section
+
+# Korrekturlesen
+
+* Redaktion liest idR via proseo Korrektur und nimmt ggf. Änderungen in Markdown vor (daher: so wenig wie möglich manuell an HTML/PDF frickeln!)
