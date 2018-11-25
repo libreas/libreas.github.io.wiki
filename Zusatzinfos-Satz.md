@@ -14,7 +14,7 @@
 * **Achtung** bei Anführungszeichen im Titel - in YAML ersetzen: `"` -> <q>
 * index.html sollte mit `---` beginnen (keine Leerzeile!)
 
-# Abbildungen`
+# Abbildungen
 
 * Markdown Syntax: `![caption](img/$filename)`
 * ggf. prüfen: muss Datei noch gedreht/beschnitten werden?
@@ -30,3 +30,7 @@ magick convert image.jpg -resize 50% image.jpg
 * LaTeX: Pandoc 'übersetzt' Tabellen als `longtable` (Tabelle, die sich über mehrere Seiten ziehen kann) - häufig, aber nicht in allen Fällen gut
 * ggf. nützlich, wenn pandoc-Konviertierung ungünstig: [Tables Generator](https://www.tablesgenerator.com/) (versch. Input/Output-Optionen - u.a. tex + MD)
 
+# Besonderheiten LaTeX / PDF
+
+* nach Konvertierung in tex muss Überschriftenebene angepasst werden (mit `sed`: "subsection" ersetzen mit "section")
+* Grund: Überschriften in Markdown starten bei Ebene 3 (Ebene 1+2 werden als etwas anderes interpretiert); um korrekte Ebene in PDF zu erzeugen, muss Ebene angepasst werden - z.B. md: level 3 = tex: section
