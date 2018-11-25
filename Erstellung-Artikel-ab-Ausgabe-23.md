@@ -82,7 +82,7 @@ git push origin source
 
 Die Erstellung der URLs je Ausgabe und Artikel erfolgt wie bisher über die abgelegte Ordnerstruktur.
 
-Eine Ausgabe besteht aus einem Ordner, der Ordner für jeden Artikel enthält. Eine Ordnerstruktur sieht wie folgt aus:
+Eine Ausgabe besteht aus einem Ordner, der Ordner für jeden Artikel enthält. Bilder/Grafiken werden in Unterordner `img` abgelegt. Eine Ordnerstruktur sieht wie folgt aus:
 
 ```shell
 - Ausgabe XX
@@ -91,13 +91,14 @@ Eine Ausgabe besteht aus einem Ordner, der Ordner für jeden Artikel enthält. E
 - -- index.html
 - - Artikel1
 - --- index.html
-- --- abbildung.png
+- --- img/abbildung.png
 - - Artikel2
 - -- index.html
 …
 - Ausgabe XXX
 
 ```
+
 Ein Ordner je Artikel ist notwendig, damit wir URIs generieren können. Anstelle von
 
 ```shell
@@ -139,7 +140,7 @@ footer: true
 
 ---
 ```
-Mehrere Autoren werden als Liste angeführt. Wenn Kommentare gewünscht sind, dann
+Mehrere Autoren werden als Liste angeführt. Wenn Kommentare (Einbindung disqus-AddOn) gewünscht sind, dann
 
 ```yaml
 comments: true
