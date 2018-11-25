@@ -12,7 +12,7 @@ Erfahrungen haben gezeigt, dass EINE Vorlage für die AutorInnen weitgehend igno
 
 ### Methode
 
-Für Ausgabe 24 wollen wir folgendes versuchen:
+Seit Ausgabe 24 machen wir Folgendes:
 
 ```                                            
 
@@ -24,53 +24,4 @@ Für Ausgabe 24 wollen wir folgendes versuchen:
 
 ```
 
-#### doc to md
-
-```
-$ textutil -convert html artikel.doc -stdout | pandoc -f html -t markdown -o artikel.md
-```
-
-bekannte Probleme:
-
-- [textutils](http://ss64.com/osx/textutil.html) läuft nur auf Mac OS
-- Fußnoten werden nicht vollständig übernommen.
-
-Fußnoten in ```markdown```
-
-```
-im Text.[1^]
-
-[^1]: Klaus Gantert (2011): Elektronische Informationsressourcen für
-Historiker (= Bibliotheks- und Informationspraxis ; 43). Berlin ; Boston
-MA : De Gruyter Saur. Rezension:
-http://libreas.eu/ausgabe20/texte/16wiederkehr.htm.
-```
-
-#### md to pdf
-
-Mittels tex
-
-```
-pandoc --template=../header.sty --include-in-header=meta.tex  --smart --include-before=abstractTex.tex --include-after=author.tex -N  --toc master.md -o master.tex
-```
-
-Änderung der `section`:
-
-```
-sed -i.bak 's/subsubsection*/section*/g' master.tex
-````
-
-TeX-Vorlage für LIBREAS entwickeln: `header.sty`
-
-#### md to html
-
-```
-pandoc -S --include-before=meta.yaml --html-q-tags --toc master.md -o index.html
-```
-
-submodule update
-
-```
-$ git submodule foreach git pull origin master
-````
-
+siehe vollständigen [Workflow im Detail](https://github.com/libreas/libreas.github.io/wiki/Workflow-Satz) (s. auch [Zusatzinfos/häufige Fehler](https://github.com/libreas/libreas.github.io/wiki/Zusatzinfos-Satz))
