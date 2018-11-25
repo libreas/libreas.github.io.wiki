@@ -3,6 +3,7 @@
 * Pandoc aktualisieren
 * neuen Ordner pro Artikel anlegen (Ordnername: idR Nachname Erstautor)
 * ggf. Unterordner `img` anlegen und dort Abbildungen speichern
+* s. auch [Zusatzinfos Satz](https://github.com/libreas/libreas.github.io/wiki/Zusatzinfos-Satz)
 
 # Markdown-Datei erstellen (Artikel)
 
