@@ -1,9 +1,9 @@
-This workflow aims at retrieving LIBREAS article level metadata (per issue) and prepare it for submission to DOAJ.
+This workflow aims at retrieving LIBREAS article level metadata (per issue) and prepare it for submission to DOAJ (cf. [https://doaj.org/features#xml_upload] for required/optional fields and.
 
 Tools needed: 
 
 * **Openrefine** to harvest metadata from edoc and prepare the XML file (download at http://openrefine.org/) 
-* any **text editor** since some minor manual edits are necessary
+* any **text editor** since some minor manual edits are necessary (e.g. Sublime, TextWrangler)
 
 # 1. Get Identifiers for all Articles per Issue
 
@@ -84,6 +84,7 @@ Tools needed:
 ## 3.8. check data
 
 * cross-check all values by faceting columns: "title", "author", "language", "doi", "abstract", "keywords", "libreasURL" -> edit manually if necessary
+  - subtitle not exposed in edoc OAI_DC -> when checking the Libreas URL one might check title, too (DOAJ has no extra field for subtitles - just append it to main title: "$title : §subtitle")
 
 # 4. Export in DOAJ-XML
 
@@ -142,12 +143,12 @@ leave empty!
 
 # 5. Upload in DOAJ 
 
-* Cross-check xml file with DOAJ schema file (xsd): https://www.freeformatter.com/xml-validator-xsd.html
+* Cross-check xml file with DOAJ schema file ([https://doaj.org/static/doaj/doajArticles.xsd](xsd)): https://www.freeformatter.com/xml-validator-xsd.html
 * log in to publisher area in DOAJ
 * tab "Upload Article XML" -> Upload XML file
 
 
-# Reuse commands in OpenRefine (1.2.-3.6.)
+# Reuse commands in OpenRefine (steps 1.2.-3.6.)
 
 * in Open Refine you can apply scripts: export operations from one project and apply to new project \o/
 * we need to create new project (step 1.1.)
