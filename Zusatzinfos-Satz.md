@@ -32,5 +32,6 @@ magick convert image.jpg -resize 50% image.jpg
 
 # Besonderheiten LaTeX / PDF
 
+* pandoc scheint ab Version 2 für MD/TEX standardmäßig smart quotes zu setzen, der Zusatz `--smart` erscheint nicht mehr erforderlich
 * nach Konvertierung in tex muss Überschriftenebene angepasst werden (mit `sed`: "subsection" ersetzen mit "section")
 * Grund: Überschriften in Markdown starten bei Ebene 3 (Ebene 1+2 werden als etwas anderes interpretiert); um korrekte Ebene in PDF zu erzeugen, muss Ebene angepasst werden - z.B. md: level 3 = tex: section
