@@ -78,7 +78,7 @@ Tools needed:
 
 * on column: "edoc xml - format=rdf" -> `Edit column` -> `Add column based on this column...`
   - new column name: "libreasURL"
-  - Expression (**edit issue number in URL accordingly!**): `"http://libreas.eu/ausgabe32/" + toLowercase(value.parseHtml().select("dc|creator")[0].htmlText().split(", ")[0])`
+  - Expression (**edit issue number in URL accordingly!**): `"http://libreas.eu/ausgabe34/" + toLowercase(value.parseHtml().select("dc|creator")[0].htmlText().split(", ")[0])`
 
 * on column: "libreasURL" -> `Facet` -> `Text facet` 
   - check each URL + edit manually (e.g. for Editorial, DLDL, articles for which URL does not contain 1st author's last name)
@@ -112,8 +112,8 @@ Tools needed:
     <publisher>Institut für Bibliothekswissenschaft Berlin</publisher>
     <journalTitle>Libreas : Library Ideas</journalTitle>
     <issn>18607950</issn>
-    <publicationDate>2017-12</publicationDate>
-    <issue>32</issue>
+    <publicationDate>2018-11</publicationDate>
+    <issue>34</issue>
     <doi>{{cells["doi"].value}}</doi>
     <documentType>article</documentType>
     <title language="{{cells["language"].value}}">{{cells["title"].value}}</title>
