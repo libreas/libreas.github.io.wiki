@@ -141,6 +141,7 @@ leave empty!
 * search for `"    <abstract language="ger">null</abstract>"` -> delete line if no abstract available
 * search for `"    <abstract language="eng">null</abstract>"` -> delete line if no abstract available
 * search for `"    <keywords><keyword></keyword></keywords>"` -> delete line if no keywords available
+* search for `"    <keywords><keyword>null</keyword></keywords>"` -> delete line if no keywords available
 
 
 # 5. Upload in DOAJ 
