@@ -8,10 +8,15 @@
   - Metadaten (YAML, tex)
 * Überschriften: oberste Ebene sollte Überschrift 3. Ebene in .md-Datei sein (gekennzeichnet mit `###`)
 
-# Bekannte Fehlerquellen
+# Meta-Dateien
 
+* Metadaten werden separat angelegt `meta.yaml` für HTML-Ansicht, `meta.tex` für PDF
 * in YAML: `date` immer vollständig angeben, z.B. `2018-01-01` (sonst Fehler bei HTML-Ausgabe)
 * **Achtung** bei Anführungszeichen im Titel - in YAML ersetzen: `"` -> `<q>`
+* besondere Zeichen in `meta.tex` auch tex-konform schreiben (z.B. em-dash als `--`)
+
+# Bekannte Fehlerquellen
+
 * index.html sollte mit `---` beginnen (keine Leerzeile!)
 
 # Abbildungen
