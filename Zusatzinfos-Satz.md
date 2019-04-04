@@ -6,6 +6,7 @@
   - Abstract (MD -> HTML / TEX>PDF)
   - Vita (MD -> HTML / TEX>PDF)
   - Metadaten (YAML, tex)
+* Überschriften: oberste Ebene sollte Überschrift 3. Ebene in .md-Datei sein (gekennzeichnet mit `###`)
 
 # Bekannte Fehlerquellen
 
