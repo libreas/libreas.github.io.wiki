@@ -1,5 +1,6 @@
 # Vorarbeiten
 
+* beim ersten Artikel: GitRepo Ausgabe clonen
 * Pandoc aktualisieren
 * neuen Ordner pro Artikel anlegen (Ordnername: idR Nachname Erstautor)
 * ggf. Unterordner `img` anlegen und dort Abbildungen speichern
