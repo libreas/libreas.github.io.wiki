@@ -1,6 +1,8 @@
 # Allgemein (neue Ausgabe)
 
-* nicht vergessen: Pandoc aktualisieren (via homebrew auf Mac OSX: `brew upgrade pandoc`), s. auch [Pandoc manual](https://pandoc.org/MANUAL.html)
+* nicht vergessen: 
+  - Git-Repo pro Ausgabe clonen! (clonen des gesamten Libreas-Repos vermutlich nicht ausreichend, nur wenn Repo der Ausgabe separat geclont wird, klappt es auch mit HTML-Vorschau in localhost)
+  - Pandoc aktualisieren (via homebrew auf Mac OSX: `brew upgrade pandoc`), s. auch [Pandoc manual](https://pandoc.org/MANUAL.html)
 * 1 Ordner pro Artikel anlegen (+ ggf. Unterordner `img` für Abbildungen); standardmäßig gibt es folgende Dateien pro Artikel (mitunter fehlt Abstract):
   - Artikel (docx -> MD -> HTML / TEX>PDF)
   - Abstract (MD -> HTML / TEX>PDF)
