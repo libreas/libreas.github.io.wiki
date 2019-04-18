@@ -17,6 +17,7 @@ Markdown nachbearbeiten:
 * löschen: `—-- title stuff —--`
 * Anführungszeichen: (single + double) 'smart quotes' mit 'normalen' Anführungszeichen ersetzen
 * Links zu Abb. editieren
+* Hierarchie Überschriften: oberste Ebene sollte `###` sein (h1 (`===` oder `#`) + h2 (`---` oder `##`) ersetzen und ggf. weitere Ebenen entsprechend anpassen
 
 # Metadaten / Zusatzdateien
 
@@ -36,11 +37,11 @@ pandoc abstract.md -o abstract.tex
 pandoc --template=../header.sty --include-in-header=meta.tex --include-before=abstract.tex --include-after=vita.tex -N --toc master.md -o master.tex
 ```
 
-Überschriftenebene anpassen:
+Überschriftenebene anpassen (in dieser Reihenfolge!):
 ```
 sed -i.bak 's/subsubsection*/section*/g' master.tex
-sed -i.bak 's/paragraph*/subsection*/g' master.tex
 sed -i.bak 's/subparagraph*/subsubsection*/g' master.tex
+sed -i.bak 's/paragraph*/subsection*/g' master.tex
 ```
 
 PDF kompilieren:
