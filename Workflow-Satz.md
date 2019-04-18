@@ -54,10 +54,7 @@ PDF prüfen: Werden alle Bilder korrekt dargestellt? Tabellen ok? Muss bei Umbr�
 pandoc --include-before=meta.yaml --include-after=vita.html --html-q-tags --toc master.md -o index.html
 ```
 
-* we do not need head or closing tags (check prior index.html to make sure you delete all necessary parts)
-*  manually before compiling with Jekyll
-
-HTML nachbearbeiten: 
+# HTML nachbearbeiten: 
 
 * head / closing tags löschen (alles bis `---`und `</body></html>`
 * index.html sollte mit `---` beginnen (keine Leerzeile!)
