@@ -34,6 +34,7 @@ magick convert image.jpg -resize 50% image.jpg
 # Tabellen
 
 * i.d.R und für kleinere Tabellen funktioniert Konvertierung recht gut
+* in Markdown table caption ergänzen? unter Tabelle `[hier die gewünschte Beschriftung]`
 * LaTeX: Pandoc 'übersetzt' Tabellen als `longtable` (Tabelle, die sich über mehrere Seiten ziehen kann) - häufig, aber nicht in allen Fällen gut
 * ggf. nützlich, wenn pandoc-Konviertierung ungünstig: [Tables Generator](https://www.tablesgenerator.com/) (versch. Input/Output-Optionen - u.a. tex + MD)
 
