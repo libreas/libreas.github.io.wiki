@@ -39,6 +39,8 @@ pandoc --template=../header.sty --include-in-header=meta.tex --include-before=ab
 Überschriftenebene anpassen:
 ```
 sed -i.bak 's/subsubsection*/section*/g' master.tex
+sed -i.bak 's/paragraph*/subsection*/g' master.tex
+sed -i.bak 's/subparagraph*/subsubsection*/g' master.tex
 ```
 
 PDF kompilieren:
