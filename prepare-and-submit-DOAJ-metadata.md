@@ -5,6 +5,8 @@ Tools needed:
 * **Openrefine** to harvest metadata from edoc, transform data and prepare the XML file (download at http://openrefine.org/) 
 * any **text editor** since some minor manual edits are necessary (e.g. Sublime, TextWrangler)
 
+😄 [Reuse commands in OpenRefine (steps 1.2.-3.6.)](#reuse-commands-in-openrefine-steps-12-36)
+
 (workflow described here was tested with OpenRefine 3.0 + TextWrangler 5.5.2 on Mac OS X 10.10)
 
 # 1. Get Identifiers for all Articles per Issue
