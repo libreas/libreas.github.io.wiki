@@ -148,7 +148,7 @@ leave empty!
 
 # 5. Upload in DOAJ 
 
-* Cross-check xml file with DOAJ schema file ([https://doaj.org/static/doaj/doajArticles.xsd](xsd)): https://www.freeformatter.com/xml-validator-xsd.html
+* Cross-check xml file with DOAJ schema file ([xsd](https://doaj.org/static/doaj/doajArticles.xsd)): https://www.freeformatter.com/xml-validator-xsd.html
 * log in to publisher area in DOAJ
 * tab "Upload Article XML" -> Upload XML file
 
