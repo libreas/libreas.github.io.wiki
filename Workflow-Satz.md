@@ -51,6 +51,8 @@ pdflatex master.tex
 
 PDF prüfen: Werden alle Bilder korrekt dargestellt? Tabellen ok? Muss bei Umbrüchen manuell nachgeholfen werden?
 
+(new problem Dec 2019: pandoc 2.8.1. scheint nicht mehr automatisch quotes als \\enquote{} zu übersetzen. bei deutschen Text prüfen, ob Anführungszeichen typografisch korrekt -> falls nicht: ``` `` ``` ersetzen mit `\enquote{` bzw. `''` ersetzen mit `}`
+
 # HTML erstellen
 
 ```
