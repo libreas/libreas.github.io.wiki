@@ -37,13 +37,19 @@ pandoc abstract.md -o abstract.tex
 pandoc --template=../header.sty --include-in-header=meta.tex --include-before=abstract.tex --include-after=vita.tex -N --toc master.md -o master.tex
 ```
 
+Änderung Dez. 2019: enforce `\enquote{text}` für typografisch korrekte Anführungszeichen:
+
+```
+pandoc --template=../header.sty --include-in-header=meta.tex --include-before=abstract.tex --include-after=vita.tex -N --variable csquotes="true" --toc master.md -o master.tex
+```
+
 Überschriftenebene anpassen (in dieser Reihenfolge!):
 ```
 sed -i.bak 's/subsubsection*/section/g' master.tex
 sed -i.bak 's/subparagraph*/subsubsection/g' master.tex
 sed -i.bak 's/paragraph*/subsection/g' master.tex
 ```
-(note: wir machen damit aus unnummerierten Überschriften formal nummerierte Überschriften, Nummerierung wird aber durch globalen Befehl unterdrückt. damit wird sichergestellt, dass auch PDF bookmarks angelegt werden)
+*(Hinweis bzgl. Überschriftenebene: wir machen damit aus unnummerierten Überschriften formal nummerierte Überschriften, Nummerierung wird aber durch globalen Befehl unterdrückt. damit wird sichergestellt, dass auch PDF bookmarks angelegt werden)*
 
 PDF kompilieren:
 ```
