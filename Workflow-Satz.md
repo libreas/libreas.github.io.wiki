@@ -39,10 +39,11 @@ pandoc --template=../header.sty --include-in-header=meta.tex --include-before=ab
 
 Überschriftenebene anpassen (in dieser Reihenfolge!):
 ```
-sed -i.bak 's/subsubsection*/section*/g' master.tex
-sed -i.bak 's/subparagraph*/subsubsection*/g' master.tex
-sed -i.bak 's/paragraph*/subsection*/g' master.tex
+sed -i.bak 's/subsubsection*/section/g' master.tex
+sed -i.bak 's/subparagraph*/subsubsection/g' master.tex
+sed -i.bak 's/paragraph*/subsection/g' master.tex
 ```
+(note: wir machen damit aus unnummerierten Überschriften formal nummerierte Überschriften, Nummerierung wird aber durch globalen Befehl unterdrückt. damit wird sichergestellt, dass auch PDF bookmarks angelegt werden)
 
 PDF kompilieren:
 ```
