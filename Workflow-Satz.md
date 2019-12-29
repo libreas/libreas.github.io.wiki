@@ -67,6 +67,14 @@ PDF prüfen: Werden alle Bilder korrekt dargestellt? Tabellen ok? Muss bei Umbr�
 pandoc --include-before=meta.yaml --include-after=vita.html --html-q-tags --toc master.md -o index.html
 ```
 
+Wenn Überschriften auf der zweiten Ebene im Inhaltsverzeichnis dargestellt werden sollen, ist folgende pandoc Option hilfreich
+
+```
+--toc-depth=4 
+```
+
+Option `--toc` entfernen, wenn kein Inhaltsverzeichnis dargestellt werden soll.
+
 # HTML nachbearbeiten: 
 
 * head / closing tags löschen (alles bis `---`und `</body></html>`
