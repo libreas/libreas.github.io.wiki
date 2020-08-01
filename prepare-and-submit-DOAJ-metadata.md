@@ -80,7 +80,7 @@ Tools needed:
 
 * on column: "edoc xml - format=rdf" -> `Edit column` -> `Add column based on this column...`
   - new column name: "libreasURL"
-  - Expression (**edit issue number in URL accordingly!**): `"http://libreas.eu/ausgabe34/" + toLowercase(value.parseHtml().select("dc|creator")[0].htmlText().split(", ")[0])`
+  - Expression (**edit issue number in URL accordingly!**): `"https://libreas.eu/ausgabe34/" + toLowercase(value.parseHtml().select("dc|creator")[0].htmlText().split(", ")[0])`
 
 * on column: "libreasURL" -> `Facet` -> `Text facet` 
   - check each URL + edit manually (e.g. for Editorial, DLDL, articles for which URL does not contain 1st author's last name)
@@ -96,7 +96,7 @@ Tools needed:
 
 * in Refine Project: `Export` -> `Templating`
 * insert templating information (see below) 
-* please note: **two values have to be edited manually!** (`<publicationDate>` + `<issue>`)
+* please note: **two values have to be edited manually!** (`<publicationDate>` + `<volume>`)
 
 **Prefix**
 ```
@@ -106,7 +106,7 @@ Tools needed:
 
 **Row Template**
 
-**edit `<publicationDate>` + `<issue>` accordingly!**
+**edit `<publicationDate>` + `<volume>` accordingly!**
 
 ```
 <record>
@@ -115,7 +115,7 @@ Tools needed:
     <journalTitle>Libreas : Library Ideas</journalTitle>
     <issn>18607950</issn>
     <publicationDate>2018-11</publicationDate>
-    <issue>34</issue>
+    <volume>34</volume>
     <doi>{{cells["doi"].value}}</doi>
     <documentType>article</documentType>
     <title language="{{cells["language"].value}}">{{cells["title"].value}}</title>
@@ -144,7 +144,7 @@ leave empty!
 * search for `"    <abstract language="eng">null</abstract>"` -> delete line if no abstract available
 * search for `"    <keywords><keyword></keyword></keywords>"` -> delete line if no keywords available
 * search for `"    <keywords><keyword>null</keyword></keywords>"` -> delete line if no keywords available
-
+* think: HTML characters in title and/or abstract that need to be escaped? (e.g. `&` -> `&amp;`)
 
 # 5. Upload in DOAJ 
 
