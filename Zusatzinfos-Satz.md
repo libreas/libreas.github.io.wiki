@@ -10,6 +10,8 @@
   - Metadaten (YAML, tex)
 * Überschriften: oberste Ebene sollte Überschrift 3. Ebene in .md-Datei sein (gekennzeichnet mit `###`)
 * DLDL: einzelne Beiträge in einer Rubrik sollen durch horizontale Linie getrennt sein (in markdown ggf. ergänzen "---")
+* in markdown können auch Unicode character direkt genutzt werden -- dazu [decimal form nutzen] (https://stackoverflow.com/questions/34538879/unicode-in-github-markdown) (s.&#8239;a. [Unicode explorer](https://unicode-explorer.com/)
+  - schmales geschütztes Leerzeichen (z.&#8239;B. zwischen Zahl und Prozentzeichen) geht mit `&#8239;` (`100&#8239;%` => 100&#8239;%)
 
 # Meta-Dateien
 
