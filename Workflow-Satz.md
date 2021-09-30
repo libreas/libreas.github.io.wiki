@@ -9,7 +9,7 @@
 # Markdown-Datei erstellen (Artikel)
 
 ```
-pandoc -s master.docx -t markdown -o master.md
+pandoc -s main.docx -t markdown -o main.md
 ```
 
 Markdown nachbearbeiten:
@@ -36,26 +36,31 @@ pandoc abstract.md -o abstract.tex
 zu Dokumentationszwecken: Befehl bis einschl. Ausgabe 35:
 
 ```
-pandoc --template=../header.sty --include-in-header=meta.tex --include-before=abstract.tex --include-after=vita.tex -N --toc master.md -o master.tex
+pandoc --template=../header.sty --include-in-header=meta.tex --include-before=abstract.tex --include-after=vita.tex -N --toc main.md -o main.tex
 ```
 
 seit Ausgabe 36 (Änderung Dez. 2019): enforce `\enquote{text}` für typografisch korrekte Anführungszeichen:
 
 ```
-pandoc --template=../header.sty --include-in-header=meta.tex --include-before=abstract.tex --include-after=vita.tex -N --variable csquotes="true" --toc master.md -o master.tex
+pandoc --template=../header.sty --include-in-header=meta.tex --include-before=abstract.tex --include-after=vita.tex -N --variable csquotes="true" --toc main.md -o main.tex
+```
+(für DLDL bzw. andere Beiträge ohne Vita/Abstract)
+
+```
+pandoc --template=../header.sty --include-in-header=meta.tex -N --variable csquotes="true" --toc main.md -o main.tex
 ```
 
 Überschriftenebene anpassen (in dieser Reihenfolge!):
 ```
-sed -i.bak 's/subsubsection*/section/g' master.tex
-sed -i.bak 's/subparagraph*/subsubsection/g' master.tex
-sed -i.bak 's/paragraph*/subsection/g' master.tex
+sed -i.bak 's/subsubsection*/section/g' main.tex
+sed -i.bak 's/subparagraph*/subsubsection/g' main.tex
+sed -i.bak 's/paragraph*/subsection/g' main.tex
 ```
 *(Hinweis bzgl. Überschriftenebene: wir machen damit aus unnummerierten Überschriften formal nummerierte Überschriften, Nummerierung wird aber durch globalen Befehl unterdrückt. damit wird sichergestellt, dass auch PDF bookmarks angelegt werden)*
 
 PDF kompilieren:
 ```
-pdflatex master.tex
+pdflatex main.tex
 ```
 
 PDF prüfen: Werden alle Bilder korrekt dargestellt? Tabellen ok? Muss bei Umbrüchen manuell nachgeholfen werden?
@@ -64,7 +69,7 @@ PDF prüfen: Werden alle Bilder korrekt dargestellt? Tabellen ok? Muss bei Umbr�
 # HTML erstellen
 
 ```
-pandoc --include-before=meta.yaml --include-after=vita.html --html-q-tags --toc master.md -o index.html
+pandoc --include-before=meta.yaml --include-after=vita.html --html-q-tags --toc main.md -o index.html
 ```
 
 Wenn Überschriften auf der zweiten Ebene im Inhaltsverzeichnis dargestellt werden sollen, ist folgende pandoc Option hilfreich
