@@ -9,6 +9,7 @@
   - Vita (MD -> HTML / TEX>PDF)
   - Metadaten (YAML, tex)
 * Überschriften: oberste Ebene sollte Überschrift 3. Ebene in .md-Datei sein (gekennzeichnet mit `###`)
+* DLDL: einzelne Beiträge in einer Rubrik sollen durch horizontale Linie getrennt sein (in markdown ggf. ergänzen "---")
 
 # Meta-Dateien
 
