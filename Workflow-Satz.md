@@ -36,6 +36,8 @@ pandoc vita.md -o vita.html
 pandoc abstract.md -o abstract.tex
 ```
 
+bitte beachten: Mailadressen/Links sollten aktiv sein (eckige Klammern -> `<so@richtig.de>` bzw. `<https://libreas.eu>`); ORCID IDs enden **nicht** auf Slash (mit Slash am Ende: redirect auf Login page, Stand Okt. 2021) -> korrekt wäre z.B. `<https://orcid.org/0000-0002-9540-5371>`
+
 # Latex/PDF
 
 zu Dokumentationszwecken: Befehl bis einschl. Ausgabe 35:
