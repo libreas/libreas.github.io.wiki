@@ -17,7 +17,7 @@ Markdown nachbearbeiten:
 * Anführungszeichen: (single + double) 'smart quotes' mit 'normalen' Anführungszeichen ersetzen
 * Links zu Abb. editieren
 * Hierarchie Überschriften: oberste Ebene sollte `###` sein (h1 (`===` oder `#`) + h2 (`---` oder `##`) ersetzen und ggf. weitere Ebenen entsprechend anpassen
-* _Pandoc_ konvertiert Links aus docx in md manchmal auf eine Weise, die für uns nicht hilfreich ist (Unterstreichung -> `[[link].{.ul}](linktext)`). (Bitte vorher in Drive/Word vorab prüfen, ob *zufällig* "[[" als Text auftaucht, es ist doch sehr unwahrscheinlich, dass "{.ul}]" im Text auftaucht.) In Texteditor suchen/ersetzen -- oder mit sed global in Terminal:
+* _Pandoc_ konvertiert Links aus docx in md manchmal auf eine Weise, die für uns nicht hilfreich ist (Unterstreichung `[[link].{.ul}](linktext)` wollen wir so nicht - Soll: `[link](linktext)`). (Bitte vorher in Drive/Word vorab prüfen, ob *zufällig* "[[" als Text auftaucht, es ist doch sehr unwahrscheinlich, dass "{.ul}]" im Text auftaucht.) In Texteditor suchen/ersetzen -- oder mit sed global in Terminal:
 
 ```
 sed -i.bak 's/\[\[/\[/g' main.md
