@@ -23,7 +23,8 @@
 * **Achtung** bei Anführungszeichen im Titel - in YAML ersetzen: `"` -> `<q>`
 * besondere Zeichen in `meta.tex` auch tex-konform schreiben (z.B. em-dash als `--`)
 
-Folgende Felder gibt's in YAML Datei: <details>
+Folgende Felder gibt's in YAML Datei: 
+<details>
 
 ```
 ---
