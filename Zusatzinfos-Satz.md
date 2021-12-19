@@ -23,6 +23,33 @@
 * **Achtung** bei Anführungszeichen im Titel - in YAML ersetzen: `"` -> `<q>`
 * besondere Zeichen in `meta.tex` auch tex-konform schreiben (z.B. em-dash als `--`)
 
+Folgende Felder gibt's in YAML Datei: <details>
+
+```
+---
+
+layout: page
+lang: "de"
+journal: "LIBREAS. Library Ideas"
+issue: ".."
+year: "YYYY"
+contributor: 
+- "Nachname, Vorname"
+title: "Titel"
+subtitle:"Subtile (if needed)"
+abstract:"Abstract in Hauptsprache"
+abstractalt:"zusätzlicher Abstract"
+pdf: "https://doi.org/10.18452/..."
+doi: "10.18452/..."
+date: YYYY-MM-TT
+comments: false
+sharing: true
+footer: true
+
+---
+```
+</details>
+
 # Bekannte Fehlerquellen
 
 * index.html sollte mit `---` beginnen (keine Leerzeile!)
