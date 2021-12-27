@@ -79,10 +79,11 @@ PDF prüfen: Werden alle Bilder korrekt dargestellt? Tabellen ok? Muss bei Umbr�
 pandoc --include-before=meta.yaml --include-after=vita.html --html-q-tags --toc main.md -o index.html
 ```
 
-Wenn Überschriften auf der zweiten Ebene im Inhaltsverzeichnis dargestellt werden sollen, ist folgende pandoc Option hilfreich: `--toc-depth=4`. (:exclamation:  bei DLDL nutzen!)
+Wenn Überschriften auf der zweiten Ebene im Inhaltsverzeichnis dargestellt werden sollen, ist folgende pandoc Option hilfreich: `--toc-depth=4`. 
+:exclamation: für DLDL nutzen wir:
 
 ```
-pandoc --include-before=meta.yaml --include-after=vita.html --html-q-tags --toc --toc-depth=4 main.md -o index.html 
+pandoc --include-before=meta.yaml --html-q-tags --toc --toc-depth=4 main.md -o index.html 
 ```
 
 Option `--toc` entfernen, wenn kein Inhaltsverzeichnis dargestellt werden soll.
