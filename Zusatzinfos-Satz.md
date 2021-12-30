@@ -19,8 +19,10 @@
 # Meta-Dateien
 
 * Metadaten werden separat angelegt `meta.yaml` für HTML-Ansicht, `meta.tex` für PDF
-* in YAML: `date` immer vollständig angeben, z.B. `2018-01-01` (sonst Fehler bei HTML-Ausgabe)
-* **Achtung** bei Anführungszeichen im Titel - in YAML ersetzen: `"` -> `<q>`
+* in YAML beachten (sonst fehlerhafte HTML-Ausgabe, ohne dass es richtige Fehlermeldung gibt)
+  * `date` immer vollständig angeben, z.B. `2018-01-01`
+  * immer nur eine Sprache angeben, z.B. `lang: "de"` -- auch falls Artikel zweisprachig ist
+  * **Achtung** bei Anführungszeichen im Titel - in YAML ersetzen: `"` -> `<q>`
 * besondere Zeichen in `meta.tex` auch tex-konform schreiben (z.B. em-dash als `--`)
 
 Folgende Felder gibt's in YAML Datei: 
@@ -37,9 +39,9 @@ year: "YYYY"
 contributor: 
 - "Nachname, Vorname"
 title: "Titel"
-subtitle:"Subtile (if needed)"
-abstract:"Abstract in Hauptsprache"
-abstractalt:"zusätzlicher Abstract"
+subtitle:"Zusatztitel" (optional)
+abstract:"Abstract in Hauptsprache" (optional)
+abstractalt:"zusätzlicher Abstract" (optional)
 pdf: "https://doi.org/10.18452/..."
 doi: "10.18452/..."
 date: YYYY-MM-TT
