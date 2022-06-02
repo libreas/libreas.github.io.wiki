@@ -22,6 +22,7 @@ Markdown nachbearbeiten:
 ```
 sed -i.bak 's/\[\[/\[/g' main.md
 sed -i.bak 's/{.ul}\]//g' main.md
+sed -i.bak 's/{.underline}\]//g' main.md
 ```
 
 # Metadaten / Zusatzdateien
