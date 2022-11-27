@@ -60,6 +60,7 @@ footer: true
 # Abbildungen
 
 * Markdown Syntax, um Abb. einzubinden: `![caption](img/$filename)`
+* Label + Nr. in Markdown ergänzen -- "Abbildung 1" oder "Figure 2" 
 * ggf. prüfen: muss Datei noch gedreht/beschnitten werden?
 * Datei zu groß? Lässt sich mit [ImageMagick](https://www.imagemagick.org/) (CL tool) leicht bearbeiten – z.B.
 
