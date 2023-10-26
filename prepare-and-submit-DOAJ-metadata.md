@@ -68,7 +68,7 @@ Tools needed:
 
 * on column: "edoc xml - format=rdf" -> `Edit column` -> `Add column based on this column...`
   - new column name: "doi"
-  - Expression: `value.parseHtml().select("dc|identifier")[3].htmlText().split("org/")[1]`
+  - Expression: `value.parseHtml().select("dc|identifier")[2].htmlText().split("org/")[1]`
 
 ## 3.6 retrieve keywords
 
@@ -113,7 +113,7 @@ Tools needed:
 <language>{{cells["language"].value}}</language>
     <publisher>Institut für Bibliothekswissenschaft Berlin</publisher>
     <journalTitle>Libreas : Library Ideas</journalTitle>
-    <issn>18607950</issn>
+    <eissn>18607950</eissn>
     <publicationDate>2018-11</publicationDate>
     <volume>34</volume>
     <doi>{{cells["doi"].value}}</doi>
