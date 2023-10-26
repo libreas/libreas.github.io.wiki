@@ -295,7 +295,7 @@ leave empty!
     "newColumnName": "doi",
     "columnInsertIndex": 2,
     "baseColumnName": "edoc xml - format=rdf",
-    "expression": "grel:value.parseHtml().select(\"dc|identifier\")[3].htmlText().split(\"org/\")[1]",
+    "expression": "grel:value.parseHtml().select(\"dc|identifier\")[2].htmlText().split(\"org/\")[1]",
     "onError": "set-to-blank"
   },
   {
