@@ -287,7 +287,7 @@ leave empty!
   },
   {
     "op": "core/column-addition",
-    "description": "Create column doi at index 2 based on column edoc xml - format=rdf using expression grel:value.parseHtml().select(\"dc|identifier\")[3].htmlText().split(\"org/\")[1]",
+    "description": "Create column doi at index 2 based on column edoc xml - format=rdf using expression grel:value.parseHtml().select(\"dc|identifier\")[2].htmlText().split(\"org/\")[1]",
     "engineConfig": {
       "mode": "row-based",
       "facets": []
