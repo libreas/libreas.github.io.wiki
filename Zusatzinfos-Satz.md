@@ -60,14 +60,14 @@ footer: true
 # Abbildungen
 
 * Markdown Syntax, um Abb. einzubinden: `![caption](img/$filename)`
-  * wenn es (was besser wäre) zusätzlich richtige ALT-Texte gibt (statt nur Abb.beschriftung), besser so: `![alt text](<image_url> “Your image caption”)` [Quelle](https://www.docstomarkdown.pro/add-image-captions-to-images-in-jekyll-blog-posts-with-markdown/)
 * Label + Nr. in Markdown ergänzen -- "Abbildung 1" oder "Figure 2" 
 * ggf. prüfen: muss Datei noch gedreht/beschnitten werden?
 * Datei zu groß? Lässt sich mit [ImageMagick](https://www.imagemagick.org/) (CL tool) leicht bearbeiten – z.B.
-
 ```
 magick convert image.jpg -resize 50% image.jpg
 ```
+* bei Konvertierung in HTML setzt Pandoc automatisch Abb.beschriftung auch als ALT-Text. Besser wäre, zusätzlich zu der Abbildungsbeschriftung eine richtige Beschreibung der Abbildung zu ergänzen (für Personen mit Sehbeeinträchtigung) -- noch nicht bekannt, wie das direkt in Markdown umgesetzt werden kann, daher workaround: in MD als Kommentar einfügen (`<!-- ALT Text -->`, dabei aber Leerzeile vor Kommentar lassen, damit Bild ordentlich von Pandoc in figure-Umgebung gepackt wird) und nach Konvertierung in HTML den Text (same as figcaption) in Tag `alt=...` ersetzen)
+* in LaTeX Paket [`accessibility`](https://ctan.math.washington.edu/tex-archive/macros/latex/contrib/accessibility/accessibility.pdf) nutzen (`\usepackage{accessibility}`) und dann in figure-Umgebung `\alt{ALT Text}` (zusätzlich zu \caption{...})
 
 # Tabellen
 
