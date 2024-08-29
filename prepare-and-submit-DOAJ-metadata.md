@@ -313,3 +313,7 @@ leave empty!
   }
 ]
 ```
+
+# how to correct metadata in DOAJ
+
+any error in the uploaded xml? no problem, just upload corrected xml ... and wait (it might take a while until the data is updated, keep up the faith)
